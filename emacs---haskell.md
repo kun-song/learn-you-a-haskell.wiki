@@ -6,5 +6,5 @@
 
 参考文章：
 
-* [Haskell in Emacs(http://sritchie.github.io/2011/09/25/haskell-in-emacs/)
-* []()
+* [Haskell in Emacs](http://sritchie.github.io/2011/09/25/haskell-in-emacs/)
+* [Emacs for Haskell](https://wiki.haskell.org/Haskell_mode_for_Emacs)
