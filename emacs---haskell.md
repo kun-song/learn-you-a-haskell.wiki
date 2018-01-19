@@ -2,3 +2,9 @@
 2. 安装 spacemacs：`git clone https://github.com/syl20bnr/spacemacs ~/.emacs.d`
 3. 开启 `haskell-mode`：`M-x haskell-mode`
 4.  
+
+
+参考文章：
+
+* [Haskell in Emacs(http://sritchie.github.io/2011/09/25/haskell-in-emacs/)
+* []()
