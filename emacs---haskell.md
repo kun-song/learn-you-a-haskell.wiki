@@ -1,1 +1,4 @@
-`M-x haskell-mode` 开启 `haskell-mode`
+1. 删除自带的 emacs 配置：`rm -rf .emacs.d/  rm .emacs`
+2. 安装 spacemacs：`git clone https://github.com/syl20bnr/spacemacs ~/.emacs.d`
+3. 开启 `haskell-mode`：`M-x haskell-mode`
+4.  
